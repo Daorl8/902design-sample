@@ -39,7 +39,7 @@
 <script>document.documentElement.className+=' js';</script>
 <style>
 @font-face{ font-family:"D9 Serif"; font-style:normal; font-weight:300 500; font-display:swap; src:url("d9-cormorant-v01.woff2") format("woff2"); }
-@font-face{ font-family:"D9 Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("d9-pretendard-v01.woff2") format("woff2"); }
+@font-face{ font-family:"D9 Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("d9-pretendard-v02.woff2") format("woff2"); }
 
 /* 902디자인 · "Camera Roll" — 흰 바탕 + 먹색 · 사장님 인스타 [ My Camera Roll ]처럼 둥근 사진 칸 + 세로 대괄호 라벨 */
 :root{
@@ -177,6 +177,7 @@ section[id]{ scroll-margin-top:112px; }
 .js .reveal.is-in{ opacity:1; transform:none; }
 @media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
 
+@media (max-width:639.98px){ .works{ grid-template-columns:repeat(2,minmax(0,1fr)); } .works li:nth-child(9){ display:none; } }
 @media (min-width:640px){
   .tiles{ grid-template-columns:repeat(3,minmax(0,1fr)); }
   .plist li{ grid-template-columns:9em minmax(0,1fr); gap:16px; align-items:baseline; }
@@ -224,7 +225,7 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap grid">
       <div class="reveal">
         <p class="label">[ Interior design studio ]</p>
-        <h1 id="hero-h">Where everyday stays</h1>
+        <h1 id="hero-h">Where the everyday stays</h1>
         <p class="lead">902 디자인은 고객님과의 소통을 통해 <span class="nw">컨셉과 구조를 만들어 갑니다</span></p>
         <p class="lead2">일상이 머무는 공간 · <span class="nw">판교 · 분당 아파트 인테리어</span></p>
         <div class="btns">
@@ -238,7 +239,7 @@ section[id]{ scroll-margin-top:112px; }
         <li><img loading="lazy" src="d9-t3.webp" alt="화이트 상부장과 우드 하부장 주방" width="560" height="560" /></li>
         <li><img loading="lazy" src="d9-t4.webp" alt="거울과 붙박이장이 이어지는 복도" width="560" height="560" /></li>
         <li><img loading="lazy" src="d9-t5.webp" alt="창이 넓은 빈 거실" width="560" height="560" /></li>
-        <li><img loading="lazy" src="d9-t6.webp" alt="간접조명이 들어간 우드 수납 공간" width="560" height="560" /></li>
+        <li><img loading="lazy" src="d9-t6.webp" alt="스톤 벽과 낮은 벤치, 간접조명 니치가 있는 공간" width="560" height="560" /></li>
       </ul>
     </div>
   </section>
@@ -255,9 +256,9 @@ section[id]{ scroll-margin-top:112px; }
         </div>
       </div>
       <ol class="points">
-        <li class="reveal"><span class="n">01</span><div><b>소통으로 만드는 컨셉과 구조</b><p>고객님과의 소통을 통해 컨셉과 구조를 만들어 갑니다.</p></div></li>
-        <li class="reveal"><span class="n">02</span><div><b>디자인 · 시공</b><p>디자인부터 시공까지 902디자인이 직접 진행합니다.</p></div></li>
-        <li class="reveal"><span class="n">03</span><div><b>일상의 편리함</b><p>그 공간에서 생활하는 분들의 일상이 얼마나 편리하고 쾌적해질 수 있는지도 중요하다고 생각합니다.</p></div></li>
+        <li class="reveal"><span class="n">01</span><div><b>공간마다 다른 특징</b><p>공간마다 가진 특징을 최대한 살리면서 디자인과 실용성 모두 놓치지 않기 위해 고민합니다.</p></div></li>
+        <li class="reveal"><span class="n">02</span><div><b>디자인 · 시공</b><p>모든 프로젝트에 902디자인이 직접 참여합니다.</p></div></li>
+        <li class="reveal"><span class="n">03</span><div><b>일상의 편리함</b><p>인테리어는 단순히 공간을 아름답게 꾸미는 것뿐만 아니라, 그 공간에서 생활하는 분들의 일상이 얼마나 편리하고 쾌적해질 수 있는지도 중요하다고 생각합니다.</p></div></li>
       </ol>
     </div>
   </section>
@@ -337,7 +338,7 @@ section[id]{ scroll-margin-top:112px; }
         <div class="row"><dt><span>07</span>바닥마감</dt><dd><span class="nw">강마루 ·</span> <span class="nw">타일마감 ·</span> <span class="nw">원목마루</span></dd></div>
         <div class="row"><dt><span>08</span>가구공사</dt><dd><span class="nw">주방가구교체 ·</span> <span class="nw">현관 공용부 가구교체 ·</span> <span class="nw">각방 붙박이장 교체 ·</span> <span class="nw">아이방 가구제작</span></dd></div>
       </dl>
-      <p class="scope-note reveal">평수 · 공사시작일 · 입주예정일 · 희망예산을 알려주시면 상담이 빨라요. 내방가능한 날짜 말씀주시면 연락드리겠습니다.</p>
+      <p class="scope-note reveal">평수 · 공사시작일 · 입주예정일 · 희망예산을 알려주시면 상담이 빨라요. 방문 가능한 날짜는 <span class="nw">전화로 알려 주세요.</span></p>
     </div>
   </section>
 
