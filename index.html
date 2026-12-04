@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>902디자인 902DESIGN | 판교 · 분당 인테리어 디자인 스튜디오</title>
+<meta name="description" content="일상이 머무는 공간. 판교공원로 902디자인 — 고객님과의 소통을 통해 컨셉과 구조를 만들어 가는 아파트 인테리어 · 리모델링. 공사 문의 031-709-0902." />
+<meta name="theme-color" content="#F6F4F0" />
+<link rel="canonical" href="https://902design-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="902디자인" />
+<meta property="og:title" content="902디자인 · 일상이 머무는 공간" />
+<meta property="og:description" content="고객님과의 소통을 통해 컨셉과 구조를 만들어 갑니다." />
+<meta property="og:url" content="https://902design-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://902design-sample.lgt3232.workers.dev/og-902.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "902디자인",
+  "alternateName": "902DESIGN",
+  "url": "https://902design-sample.lgt3232.workers.dev/",
+  "image": "https://902design-sample.lgt3232.workers.dev/og-902.jpg",
+  "telephone": "+82-31-709-0902",
+  "address": { "@type": "PostalAddress", "streetAddress": "판교공원로5길 29 101호", "addressLocality": "성남시 분당구", "addressRegion": "경기도", "addressCountry": "KR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "10:00", "closes": "14:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/902_design__/", "https://blog.naver.com/902_design"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="d9-cormorant-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"D9 Serif"; font-style:normal; font-weight:300 500; font-display:swap; src:url("d9-cormorant-v01.woff2") format("woff2"); }
+@font-face{ font-family:"D9 Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("d9-pretendard-v01.woff2") format("woff2"); }
+
+/* 902디자인 · "Daily Gallery" — 웜 화이트 + 스톤 + 우드 한 방울 · 사진이 주인공, 글은 여백 속에 */
+:root{
+  --bg:#F6F4F0;
+  --stone:#ECE7DF;      /* 띠 */
+  --ink:#24211D;
+  --soft:#5F5850;       /* 바탕 6.4 · 띠 5.7 */
+  --line:#DCD5CA;
+  --wood:#7A5C42;       /* 라벨 · 번호(바탕 5.6 · 띠 5.0) */
+  --serif:"D9 Serif", "D9 Sans", serif;
+  --sans:"D9 Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --r:2px;
+  --gut:clamp(20px,5vw,64px);
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.8; letter-spacing:-.01em; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+p{ margin:0; }
+h1,h2,h3{ margin:0; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1240px; margin:0 auto; padding:0 var(--gut); }
+section[id]{ scroll-margin-top:112px; }
+:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.4em; border:1px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:600; transition:background .25s ease, color .25s ease; }
+.btn.dark{ background:var(--ink); color:#fff; }
+.btn.line{ background:transparent; color:var(--ink); }
+.btn svg{ width:17px; height:17px; flex:none; }
+@media (hover:hover){ .btn.dark:hover{ background:#000; } .btn.line:hover{ background:var(--ink); color:#fff; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
+.logo{ display:flex; align-items:center; gap:10px; white-space:nowrap; }
+.logo img{ width:148px; height:auto; }
+.logo small{ font-size:.76rem; font-weight:500; color:var(--soft); }
+.nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,30px); }
+.nav a:not(.btn){ font-family:var(--serif); font-size:1.08rem; font-weight:500; letter-spacing:.04em; color:var(--soft); white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--ink); } }
+.nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:20px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; font-family:var(--serif); font-size:1.05rem; font-weight:500; color:var(--soft); }
+
+/* 히어로: 사진 먼저, 글은 아래 */
+.hero .pic{ margin:0; }
+.hero .pic img{ width:100%; aspect-ratio:16/9; max-height:min(68vh,700px); object-fit:cover; }
+.hero .txt{ display:grid; gap:24px; padding-top:clamp(36px,5vw,64px); }
+.label{ font-family:var(--serif); font-size:1rem; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--wood); }
+.hero h1{ margin-top:12px; font-family:var(--serif); font-weight:300; font-size:clamp(2.6rem,7vw,5.2rem); line-height:1.12; letter-spacing:-.01em; }
+.hero .lead{ font-size:clamp(1.05rem,2.3vw,1.2rem); font-weight:500; line-height:1.75; text-wrap:balance; }
+.hero .lead2{ margin-top:8px; color:var(--soft); text-wrap:balance; }
+.hero .btns{ margin-top:24px; }
+
+/* 섹션 머리 */
+.sec{ padding:clamp(88px,12vw,140px) 0 0; }
+.band{ background:var(--stone); padding-bottom:clamp(88px,12vw,140px); margin-top:clamp(88px,12vw,140px); }
+.head{ display:grid; gap:10px; margin-bottom:clamp(30px,4.5vw,52px); }
+.head h2{ font-family:var(--serif); font-weight:300; font-size:clamp(2.4rem,6vw,4rem); line-height:1.05; text-wrap:balance; }
+.head p:not([class]){ color:var(--soft); max-width:38em; text-wrap:balance; }
+
+/* 소개 */
+.about{ display:grid; gap:32px; }
+.about .say{ font-size:clamp(1.15rem,2.6vw,1.42rem); font-weight:500; line-height:1.75; text-wrap:balance; }
+.about .body p:not([class]){ color:var(--soft); text-wrap:balance; }
+.about .body .say + p{ margin-top:18px; }
+.points{ list-style:none; margin:clamp(36px,5vw,56px) 0 0; padding:0; display:grid; gap:0; border-top:1px solid var(--ink); }
+.points li{ display:grid; grid-template-columns:52px 1fr; gap:8px; padding:20px 0; border-bottom:1px solid var(--line); }
+.points .n{ font-family:var(--serif); font-size:1.4rem; font-weight:500; color:var(--wood); line-height:1.2; font-variant-numeric:lining-nums; }
+.points b{ display:block; font-weight:700; }
+.points p:not([class]){ margin-top:4px; color:var(--soft); font-size:.95rem; text-wrap:balance; }
+
+/* 작업 사진 */
+.works{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-auto-flow:dense; gap:10px; }
+.works li{ margin:0; }
+.works img{ width:100%; height:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.works li.wide{ grid-column:1 / -1; }
+.works li.wide img{ aspect-ratio:3/2; }
+.works-note{ margin-top:16px; font-size:.9rem; color:var(--soft); }
+.works-note a{ text-decoration:underline; text-decoration-color:var(--wood); text-underline-offset:3px; }
+
+/* 프로젝트 */
+.feature{ display:grid; gap:28px; padding:clamp(24px,4vw,40px); background:var(--bg); border-radius:var(--r); }
+.feature h3{ font-size:clamp(1.25rem,3vw,1.55rem); font-weight:700; line-height:1.45; text-wrap:balance; }
+.feature .meta{ margin:14px 0 0; border-top:1px solid var(--ink); }
+.feature .meta .row{ display:grid; grid-template-columns:6.5em 1fr; gap:10px; padding:11px 0; border-bottom:1px solid var(--line); font-size:.95rem; }
+.feature .meta dt{ color:var(--soft); }
+.feature .meta dd{ margin:0; font-weight:600; }
+.feature ul{ list-style:none; margin:0; padding:0; display:grid; gap:14px; }
+.feature li{ padding-left:18px; position:relative; color:var(--soft); text-wrap:balance; }
+.feature li::before{ content:""; position:absolute; left:0; top:.78em; width:8px; height:1px; background:var(--wood); }
+.plist{ list-style:none; margin:clamp(36px,5vw,56px) 0 0; padding:0; border-top:1px solid var(--ink); }
+.plist li{ display:grid; grid-template-columns:minmax(0,1fr); gap:2px; padding:16px 0; border-bottom:1px solid var(--line); }
+.plist .loc{ font-family:var(--serif); font-size:1.02rem; font-weight:500; letter-spacing:.06em; color:var(--wood); }
+.plist b{ font-weight:600; text-wrap:balance; }
+.plist-note{ margin-top:16px; font-size:.9rem; color:var(--soft); }
+.plist-note a{ text-decoration:underline; text-decoration-color:var(--wood); text-underline-offset:3px; }
+
+/* 시공 범위 */
+.scope{ margin:0; display:grid; gap:0; border-top:1px solid var(--ink); }
+.scope .row{ display:grid; grid-template-columns:minmax(0,1fr); gap:4px; padding:18px 0; border-bottom:1px solid var(--line); }
+.scope dt{ font-weight:700; }
+.scope dt span{ font-family:var(--serif); font-weight:500; font-size:1.02rem; letter-spacing:.06em; color:var(--wood); margin-right:10px; }
+.scope dd{ margin:0; color:var(--soft); text-wrap:balance; }
+.scope-note{ margin-top:18px; color:var(--soft); font-size:.92rem; }
+
+/* 오시는 길 · 상담 */
+.visit{ display:grid; gap:30px; }
+.info{ margin:0; border-top:1px solid var(--ink); }
+.info .row{ display:grid; grid-template-columns:84px 1fr; gap:12px; padding:15px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.info dt{ font-family:var(--serif); font-size:1.05rem; font-weight:500; color:var(--wood); }
+.info dd{ margin:0; text-wrap:balance; }
+.info dd small{ display:block; margin-top:2px; font-size:.88rem; color:var(--soft); }
+.visit .btns{ margin-top:24px; }
+.mapframe{ width:100%; aspect-ratio:4/3; border:0; display:block; background:var(--stone); border-radius:var(--r); }
+
+/* 푸터 */
+.foot{ margin-top:clamp(90px,12vw,140px); border-top:1px solid var(--line); padding:40px 0 120px; font-size:.86rem; color:var(--soft); }
+.foot .wrap{ display:grid; gap:14px; }
+.foot .logo img{ width:132px; }
+.foot p{ margin:0 0 6px; }
+.foot a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:600; border-left:1px solid #3D3833; }
+.quick a:first-child{ border-left:0; background:#000; }
+.quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
+
+/* 리빌 */
+.js .reveal{ opacity:0; transform:translateY(16px); transition:opacity .8s ease, transform .8s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+
+@media (min-width:640px){
+  .works{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .works li.wide{ grid-column:span 2; }
+  .works li.wide img{ aspect-ratio:auto; }
+  .plist li{ grid-template-columns:9em minmax(0,1fr); gap:16px; align-items:baseline; }
+  .scope .row{ grid-template-columns:12em minmax(0,1fr); gap:16px; align-items:baseline; }
+}
+@media (min-width:900px){
+  section[id]{ scroll-margin-top:78px; }
+  .snav{ display:none; }
+  .hero .txt{ grid-template-columns:1.1fr .9fr; gap:clamp(40px,6vw,96px); align-items:end; }
+  .about{ grid-template-columns:.9fr 1.1fr; gap:clamp(40px,6vw,96px); align-items:start; }
+  .feature{ grid-template-columns:1fr 1fr; gap:clamp(32px,5vw,72px); }
+  .visit{ grid-template-columns:1fr 1.1fr; gap:clamp(40px,6vw,96px); align-items:center; }
+  .foot{ padding-bottom:44px; }
+  .quick{ display:none; }
+}
+@media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
+@media (max-width:419.98px){ .label{ letter-spacing:.12em; } .site-head .logo small{ display:none; } .logo img{ width:124px; } .snav{ gap:13px; } .snav a{ font-size:1rem; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="902디자인 처음으로"><img src="d9-logo-v01.webp" alt="902DESIGN" width="520" height="139" /><small>902디자인</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#about">About</a><a href="#works">Works</a><a href="#projects">Projects</a><a href="#scope">Scope</a><a href="#contact">Contact</a>
+      <a class="btn dark" href="tel:0317090902">공사 문의</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#about">About</a><a href="#works">Works</a><a href="#projects">Projects</a><a href="#scope">Scope</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <figure class="pic">
+      <img src="d9-hero.webp" alt="우드 수납장과 스톤 패턴 벽, 대리석 무늬 아일랜드 상판이 있는 주방" width="1440" height="810" fetchpriority="high" />
+    </figure>
+    <div class="wrap txt">
+      <div class="reveal">
+        <p class="label"><span class="nw">Interior design studio</span> · <span class="nw">Pangyo</span></p>
+        <h1 id="hero-h">일상이 <span class="nw">머무는 공간</span></h1>
+      </div>
+      <div class="reveal">
+        <p class="lead">902 디자인은 고객님과의 소통을 통해 <span class="nw">컨셉과 구조를 만들어 갑니다</span></p>
+        <p class="lead2">판교 · 분당 아파트 인테리어 · 리모델링</p>
+        <div class="btns">
+          <a class="btn dark" href="tel:0317090902"><svg aria-hidden="true"><use href="#i-phone"/></svg>031-709-0902</a>
+          <a class="btn line" href="https://blog.naver.com/902_design" target="_blank" rel="noopener">포트폴리오 블로그</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="about">
+        <div class="head reveal">
+          <p class="label">About</p>
+          <h2 id="about-h">Less, <span class="nw">but lived in</span></h2>
+        </div>
+        <div class="body reveal">
+          <p class="say">모든 프로젝트를 저희가 직접 참여하여 오래도록 지낼 수 있는 편안하고 무드가 있는 공간을 만들어 드리고 있습니다.</p>
+        </div>
+      </div>
+      <ol class="points">
+        <li class="reveal"><span class="n">01</span><div><b>소통으로 만드는 컨셉과 구조</b><p>고객님과의 소통을 통해 컨셉과 구조를 만들어 갑니다.</p></div></li>
+        <li class="reveal"><span class="n">02</span><div><b>디자인 · 시공</b><p>디자인부터 시공까지 902디자인이 직접 진행합니다.</p></div></li>
+        <li class="reveal"><span class="n">03</span><div><b>일상의 편리함</b><p>그 공간에서 생활하는 분들의 일상이 얼마나 편리하고 쾌적해질 수 있는지도 중요하다고 생각합니다.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Works</p>
+        <h2 id="works-h">Spaces we made</h2>
+        <p>덜어낼수록 더욱 선명해지는 공간의 아름다움.</p>
+      </div>
+      <ul class="works">
+        <li class="reveal"><img loading="lazy" src="d9-w1.webp" alt="우드 벽장과 화이트 아일랜드가 있는 넓은 주방" width="720" height="900" /></li>
+        <li class="reveal"><img loading="lazy" src="d9-w2.webp" alt="간접조명이 비추는 스톤 벽 복도" width="720" height="900" /></li>
+        <li class="reveal"><img loading="lazy" src="d9-w6.webp" alt="간접조명이 들어간 우드 니치 선반과 창가" width="720" height="900" /></li>
+        <li class="reveal wide"><img loading="lazy" src="d9-w3.webp" alt="화이트 벽과 우드 아일랜드가 보이는 거실과 주방" width="900" height="600" /></li>
+        <li class="reveal"><img loading="lazy" src="d9-w4.webp" alt="그레이 타일과 거울장 간접조명이 있는 욕실" width="720" height="900" /></li>
+        <li class="reveal"><img loading="lazy" src="d9-w7.webp" alt="대리석 무늬 상판의 화이트 ㄱ자 주방" width="720" height="900" /></li>
+        <li class="reveal wide"><img loading="lazy" src="d9-w5.webp" alt="우드 수납장과 스톤 벽, 아일랜드 쿡탑이 있는 주방" width="900" height="600" /></li>
+        <li class="reveal"><img loading="lazy" src="d9-w9.webp" alt="창가 옆 간접조명 우드 선반" width="720" height="900" /></li>
+        <li class="reveal wide"><img loading="lazy" src="d9-w8.webp" alt="창가 옆 화이트 붙박이장이 있는 방" width="900" height="600" /></li>
+      </ul>
+      <p class="works-note reveal">더 많은 현장은 <a href="https://www.instagram.com/902_design__/" target="_blank" rel="noopener">인스타그램 @902_design__</a>에서 <span class="nw">볼 수 있어요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec band" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Projects</p>
+        <h2 id="projects-h">Recent projects</h2>
+      </div>
+      <article class="feature reveal" aria-labelledby="ft-h">
+        <div>
+          <p class="label">Featured</p>
+          <h3 id="ft-h">용인 수지 신봉동 동일하이빌 33평 — 좁은 주방도 넓게 활용하는 공간 설계</h3>
+          <dl class="meta">
+            <div class="row"><dt>위치</dt><dd>경기도 <span class="nw">용인시 수지구</span></dd></div>
+            <div class="row"><dt>면적</dt><dd>33평</dd></div>
+            <div class="row"><dt>시공 범위</dt><dd>전체 리모델링</dd></div>
+            <div class="row"><dt>디자인 · 시공</dt><dd>902디자인</dd></div>
+          </dl>
+        </div>
+        <ul>
+          <li>전체적인 컨셉은 그레이와 화이트의 조화입니다.</li>
+          <li>주방의 구조를 새롭게 계획해 아일랜드와 식탁을 함께 활용할 수 있는 공간을 구성했습니다.</li>
+          <li>기존 주방 베란다에 위치해 있던 세탁실을 드레스룸 내부로 이동했습니다.</li>
+          <li>벽면과 바닥을 동일한 600각 포세린 타일로 맞추어 시각적인 확장감을 주었습니다.</li>
+        </ul>
+      </article>
+      <ul class="plist">
+        <li class="reveal"><span class="loc">Pangyo</span><b>백현마을 5단지 E타입 33평 리모델링</b></li>
+        <li class="reveal"><span class="loc">Pangyo</span><b>판교알파리움2단지 아파트 인테리어 리모델링</b></li>
+        <li class="reveal"><span class="loc">Pangyo</span><b>백현마을5단지 · 트래버틴 주방과 수납 중심 톤온톤</b></li>
+        <li class="reveal"><span class="loc">Songdo</span><b>송도더샵하버뷰 13단지 · 친환경 자재</b></li>
+        <li class="reveal"><span class="loc">Pangyo</span><b>백현마을6단지 · 아이보리&amp;그레이</b></li>
+        <li class="reveal"><span class="loc">Pangyo</span><b>산운마을 13단지 · 우드&amp;화이트</b></li>
+      </ul>
+      <p class="plist-note reveal">현장별 이야기는 <a href="https://blog.naver.com/902_design" target="_blank" rel="noopener">902디자인 블로그</a>에서 <span class="nw">볼 수 있어요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec" id="scope" aria-labelledby="scope-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Scope</p>
+        <h2 id="scope-h">What we build</h2>
+        <p>견적 상담 때 공간마다 필요한 공사를 함께 정해요.</p>
+      </div>
+      <dl class="scope reveal">
+        <div class="row"><dt><span>01</span>확장공사</dt><dd><span class="nw">거실 ·</span> <span class="nw">주방 ·</span> <span class="nw">방</span></dd></div>
+        <div class="row"><dt><span>02</span>샷시공사</dt><dd><span class="nw">전체교체 ·</span> <span class="nw">부분교체 ·</span> <span class="nw">필름리폼</span></dd></div>
+        <div class="row"><dt><span>03</span>에어컨 공사</dt><dd><span class="nw">전체 시스템에어컨 ·</span> <span class="nw">일부 시스템에어컨 ·</span> <span class="nw">스탠딩, 벽걸이 에어컨</span></dd></div>
+        <div class="row"><dt><span>04</span>욕실공사</dt><dd><span class="nw">기본형(기본구조유지) ·</span> <span class="nw">고급형(디자인 및 구조변경)</span></dd></div>
+        <div class="row"><dt><span>05</span>목공사</dt><dd><span class="nw">방문교체 ·</span> <span class="nw">방문리폼 ·</span> <span class="nw">문선 ·</span> <span class="nw">몰딩 ·</span> <span class="nw">걸레받이 ·</span> <span class="nw">아트월 ·</span> <span class="nw">침대헤드월</span></dd></div>
+        <div class="row"><dt><span>06</span>벽마감</dt><dd><span class="nw">도배공사 ·</span> <span class="nw">필름공사 ·</span> <span class="nw">도장공사</span></dd></div>
+        <div class="row"><dt><span>07</span>바닥마감</dt><dd><span class="nw">강마루 ·</span> <span class="nw">타일마감 ·</span> <span class="nw">원목마루</span></dd></div>
+        <div class="row"><dt><span>08</span>가구공사</dt><dd><span class="nw">주방가구교체 ·</span> <span class="nw">현관 공용부 가구교체 ·</span> <span class="nw">각방 붙박이장 교체 ·</span> <span class="nw">아이방 가구제작</span></dd></div>
+      </dl>
+      <p class="scope-note reveal">평수 · 공사시작일 · 입주예정일 · 희망예산을 알려주시면 상담이 빨라요. 내방가능한 날짜 말씀주시면 연락드리겠습니다.</p>
+    </div>
+  </section>
+
+  <section class="sec band" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Contact</p>
+        <h2 id="contact-h">Visit the studio</h2>
+      </div>
+      <div class="visit">
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>Address</dt><dd>경기 성남시 분당구 판교공원로5길 29 <span class="nw">101호</span></dd></div>
+            <div class="row"><dt>Hours</dt><dd>월 - 금 <span class="nw">09:00 - 18:00</span><small><span class="nw">토 10:00 - 14:00 ·</span> <span class="nw">일요일 정기휴무</span></small></dd></div>
+            <div class="row"><dt>Call</dt><dd><a href="tel:0317090902">031-709-0902</a></dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn dark" href="tel:0317090902"><svg aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+            <a class="btn line" href="https://map.naver.com/p/entry/place/1222957539" target="_blank" rel="noopener">네이버 지도</a>
+          </div>
+        </div>
+        <iframe class="mapframe reveal" src="https://www.google.com/maps?q=%EA%B2%BD%EA%B8%B0%20%EC%84%B1%EB%82%A8%EC%8B%9C%20%EB%B6%84%EB%8B%B9%EA%B5%AC%20%ED%8C%90%EA%B5%90%EA%B3%B5%EC%9B%90%EB%A1%9C5%EA%B8%B8%2029&amp;output=embed" title="902디자인 위치 지도 · 경기 성남시 분당구 판교공원로5길 29" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="logo"><img src="d9-logo-v01.webp" alt="902DESIGN" width="520" height="139" /></p>
+    <p>902디자인 · 경기 성남시 분당구 판교공원로5길 29 <span class="nw">101호</span> · <a href="tel:0317090902">031-709-0902</a></p>
+    <p><span class="nw"><a href="https://blog.naver.com/902_design" target="_blank" rel="noopener">블로그</a></span> · <span class="nw"><a href="https://www.instagram.com/902_design__/" target="_blank" rel="noopener">@902_design__</a></span></p>
+    <p>© 902DESIGN</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="tel:0317090902">공사 문의</a>
+  <a href="https://blog.naver.com/902_design" target="_blank" rel="noopener">블로그</a>
+  <a href="https://map.naver.com/p/entry/place/1222957539" target="_blank" rel="noopener">길찾기</a>
+</nav>
+
+<script>
+(function(){
+  /* 리빌 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){ items.forEach(show); }, 2400);
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
