@@ -39,7 +39,7 @@
 <script>document.documentElement.className+=' js';</script>
 <style>
 @font-face{ font-family:"D9 Serif"; font-style:normal; font-weight:300 500; font-display:swap; src:url("d9-cormorant-v01.woff2") format("woff2"); }
-@font-face{ font-family:"D9 Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("d9-pretendard-v02.woff2") format("woff2"); }
+@font-face{ font-family:"D9 Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("d9-pretendard-v03.woff2") format("woff2"); }
 
 /* 902디자인 · "Camera Roll" — 흰 바탕 + 먹색 · 사장님 인스타 [ My Camera Roll ]처럼 둥근 사진 칸 + 세로 대괄호 라벨 */
 :root{
@@ -176,6 +176,7 @@ section[id]{ scroll-margin-top:112px; }
 .js .reveal{ opacity:0; transform:translateY(32px); transition:opacity 1s cubic-bezier(.22,.61,.36,1), transform 1s cubic-bezier(.22,.61,.36,1); transition-delay:var(--d,0s); }
 .js .reveal.is-in{ opacity:1; transform:none; }
 @media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+@media print{ .js .reveal{ opacity:1; transform:none; } }
 
 @media (max-width:639.98px){ .works{ grid-template-columns:repeat(2,minmax(0,1fr)); } .works li:nth-child(9){ display:none; } }
 @media (min-width:640px){
@@ -195,8 +196,9 @@ section[id]{ scroll-margin-top:112px; }
   .foot{ padding-bottom:44px; }
   .quick{ display:none; }
 }
-@media (min-width:1100px){
-  .sec .head .label{ position:absolute; left:calc(var(--gut) - 52px); top:4px; writing-mode:vertical-rl; transform:rotate(180deg); font-size:1.1rem; }
+@media (min-width:1280px){
+  .sec .head{ position:relative; }
+  .sec .head .label{ position:absolute; left:-52px; top:4px; writing-mode:vertical-rl; transform:rotate(180deg); font-size:1.1rem; }
 }
 @media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
 @media (max-width:419.98px){ .label{ letter-spacing:.12em; } .site-head .logo small{ display:none; } .logo img{ width:124px; } .snav{ gap:13px; } .snav a{ font-size:1rem; } }
@@ -257,7 +259,7 @@ section[id]{ scroll-margin-top:112px; }
       </div>
       <ol class="points">
         <li class="reveal"><span class="n">01</span><div><b>공간마다 다른 특징</b><p>공간마다 가진 특징을 최대한 살리면서 디자인과 실용성 모두 놓치지 않기 위해 고민합니다.</p></div></li>
-        <li class="reveal"><span class="n">02</span><div><b>디자인 · 시공</b><p>모든 프로젝트에 902디자인이 직접 참여합니다.</p></div></li>
+        <li class="reveal"><span class="n">02</span><div><b>소재와 빛</b><p>과한 장식 없이도 소재와 형태, 그리고 빛만으로 공간의 분위기를 살립니다.</p></div></li>
         <li class="reveal"><span class="n">03</span><div><b>일상의 편리함</b><p>인테리어는 단순히 공간을 아름답게 꾸미는 것뿐만 아니라, 그 공간에서 생활하는 분들의 일상이 얼마나 편리하고 쾌적해질 수 있는지도 중요하다고 생각합니다.</p></div></li>
       </ol>
     </div>
@@ -397,7 +399,8 @@ section[id]{ scroll-margin-top:112px; }
   }, 2400);
   /* 빠르게 지나친(앵커 이동 등) 것도 화면 위로 올라간 건 보이게 */
   var tk=false;
-  window.addEventListener('scroll',function(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; items.forEach(function(el){ if(!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); }); },{passive:true});
+  function onScroll(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; var left=0; items.forEach(function(el){ if(el.classList.contains('is-in')) return; if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } else { left++; } }); if(!left){ window.removeEventListener('scroll',onScroll); } }); }
+  window.addEventListener('scroll',onScroll,{passive:true});
   /* 사진 칸 · 목록은 한 칸씩 차례로 */
   [].slice.call(document.querySelectorAll('.works, .plist')).forEach(function(g){
     [].slice.call(g.querySelectorAll('.reveal')).forEach(function(el,i){ el.style.setProperty('--d', (i%3)*0.12+'s'); });
